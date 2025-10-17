@@ -306,7 +306,7 @@ end
 ########################################
 # Juxtaposition - check the juxtapose multiply is resolved to `JuxtTest.*` when
 # emitted by the macro in the JuxtTest module.
-# 
+#
 # This is consistent with Julia's existing system but it's not entirely clear
 # this is good - perhaps we should resolve to Base.* instead? Resolving to the
 # module-local version makes it exactly equivalent to `*`. But one might argue
@@ -535,10 +535,9 @@ f(x)::Int, g() = [1.0, 2.0]
 └──┘ ── invalid assignment location
 
 ########################################
-# Error: Destructuring assignment typdef, variable, and function (broken, legacy)
+# Error: Destructuring assignment typedef, variable, and function (broken, legacy)
 T{U}, (x::Float64, g()) = [Bool, (1, 2)]
 #---------------------
 LoweringError:
 T{U}, (x::Float64, g()) = [Bool, (1, 2)]
 #                  └─┘ ── invalid assignment location
-
